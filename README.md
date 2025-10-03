@@ -10,3 +10,5 @@
 | 6 - F   | Firefly          | ✗         |
 | 7 - G   | Walrus Weights   | ✓         |
 | 8 - H   | Free Weights     | ✗         |
+
+
